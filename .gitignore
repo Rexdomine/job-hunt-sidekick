@@ -1,0 +1,6 @@
+# Your own job search data is private. Keep it out of any repository.
+job-search/
+job-search*.zip
+__pycache__/
+.pytest_cache/
+.DS_Store
